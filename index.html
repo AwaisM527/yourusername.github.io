@@ -239,6 +239,12 @@
   .mini-list li{font-size:13px;color:var(--text-dim);display:flex;align-items:flex-start;gap:9px;line-height:1.4;}
   .mini-list li::before{content:"▹";color:var(--magenta);flex:0 0 auto;}
 
+  .cert-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;}
+  .cert-item{display:flex;align-items:flex-start;gap:12px;}
+  .cert-item svg{flex:0 0 auto;margin-top:2px;color:var(--cyan);}
+  .cert-title{font-size:13.5px;font-weight:600;color:var(--text);line-height:1.35;}
+  .cert-sub{font-size:11.5px;color:var(--text-dim);margin-top:2px;}
+
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease, transform .7s ease;}
   .reveal.in{opacity:1;transform:translateY(0);}
 
@@ -303,9 +309,8 @@
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
     Save as PDF
   </button>
-  <a class="cv-btn" href="cv.pdf" download="Muhammad_Awais_CV.pdf"> download="CV.pdf">
+  <a class="cv-btn" href="cv.pdf" download="Muhammad_Awais_CV.pdf">
     <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-  
   </a>
 </div>
 
@@ -377,6 +382,19 @@
             <span class="tl-date">2022</span>
             <div class="tl-title">Matriculation, Computer Science</div>
             <div class="tl-sub">The Arqam Schools</div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="side-section">
+        <p class="side-eyebrow">certifications</p>
+        <ul class="cert-list">
+          <li class="cert-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+            <div>
+              <div class="cert-title">CS50P: Introduction to Programming with Python</div>
+              <div class="cert-sub">Harvard University (CS50 / edX)</div>
+            </div>
           </li>
         </ul>
       </div>
@@ -493,6 +511,25 @@
               <span class="lang"><span class="lang-dot" style="background:#8B6BFF;color:#8B6BFF;"></span>n8n</span>
               <span class="lang">Google Sheets</span>
               <span class="lang">Groq AI</span>
+            </div>
+          </article>
+
+          <article class="repo-card tilt">
+            <div class="repo-head">
+              <span class="repo-name">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path></svg>
+                Assets Management System
+              </span>
+              <a class="repo-link" href="https://github.com/AwaisM527" target="_blank" rel="noopener">
+                View repo
+                <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"></path><path d="M7 7h10v10"></path></svg>
+              </a>
+            </div>
+            <p class="repo-desc">A Python desktop application for managing products, inventory, sales, receipts, daily reports, and database backups, built for a school using CustomTkinter and SQLite.</p>
+            <div class="repo-foot">
+              <span class="lang"><span class="lang-dot" style="background:#3572A5;color:#3572A5;"></span>Python</span>
+              <span class="lang">CustomTkinter</span>
+              <span class="lang">SQLite</span>
             </div>
           </article>
 
